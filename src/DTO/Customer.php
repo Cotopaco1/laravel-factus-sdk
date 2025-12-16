@@ -36,4 +36,22 @@ class Customer
             'municipality_id' => $this->municipalityId,
         ], fn ($value) => $value !== null);
     }
+
+    public static function fromArray(array $data): self
+    {
+        return new self(
+            identificationDocumentId: $data['identification_document_id'],
+            identification: $data['identification'],
+            legalOrganizationId: $data['legal_organization_id'],
+            tributeId: $data['tribute_id'],
+            dv: $data['dv'] ?? null,
+            company: $data['company'] ?? null,
+            tradeName: $data['trade_name'] ?? null,
+            names: $data['names'] ?? null,
+            address: $data['address'] ?? null,
+            email: $data['email'] ?? null,
+            phone: $data['phone'] ?? null,
+            municipalityId: $data['municipality_id'] ?? null
+        );
+    }
 }

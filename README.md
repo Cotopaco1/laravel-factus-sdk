@@ -189,6 +189,13 @@ return [
 ];
 ```
 
+## Endpoints disponibles
+
+- Facturas
+  - ✅  Crear y validar 
+  - ✅  Descargar PDF
+  - ✅  Eliminar factura no validada
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.

@@ -2,6 +2,7 @@
 
 namespace Cotopaco\Factus;
 
+use Cotopaco\Factus\Http\Clients\CreditNotes\CreditNotesClient;
 use Cotopaco\Factus\Http\Clients\Invoice\InvoiceClient;
 
 class Factus
@@ -16,5 +17,10 @@ class Factus
     public function invoice(): InvoiceClient
     {
         return $this->invoice;
+    }
+
+    public function creditNotes() : CreditNotesClient
+    {
+        return app(CreditNotesClient::class);
     }
 }
