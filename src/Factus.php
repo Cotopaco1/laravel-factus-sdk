@@ -19,7 +19,7 @@ class Factus
         return $this->invoice;
     }
 
-    public function creditNotes() : CreditNotesClient
+    public function creditNotes(): CreditNotesClient
     {
         return app(CreditNotesClient::class);
     }

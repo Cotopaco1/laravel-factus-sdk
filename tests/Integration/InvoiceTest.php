@@ -18,7 +18,7 @@ describe('Invoices', function () {
             identificationDocumentId: 3,
             identification: '123456789',
             legalOrganizationId: 1,
-            tributeId: 18, 
+            tributeId: 18,
             dv: 0,
             company: 'Empresa Test',
             tradeName: 'Test Trade',

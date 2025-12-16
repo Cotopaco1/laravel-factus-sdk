@@ -1,12 +1,11 @@
 <?php
 
 use Cotopaco\Factus\DTO\Customer;
-use Cotopaco\Factus\DTO\Invoice;
 use Cotopaco\Factus\DTO\InvoiceItem;
 use Cotopaco\Factus\Tests\TestCase;
 
 uses(TestCase::class)->in(__DIR__);
-pest()->beforeEach(function(){
+pest()->beforeEach(function () {
 
     $this->customer = new Customer(
         identificationDocumentId: 3,
@@ -36,6 +35,4 @@ pest()->beforeEach(function(){
         tributeId: 1
     );
 
-
 })->in('./Integration');
-

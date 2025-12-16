@@ -123,7 +123,7 @@ class CreditNotesListResponse extends HttpResponse
      */
     public function getSuccessfulCreditNotes(): array
     {
-        return array_filter($this->data, fn($creditNote) => $creditNote['status'] === 1);
+        return array_filter($this->data, fn ($creditNote) => $creditNote['status'] === 1);
     }
 
     /**
@@ -131,7 +131,7 @@ class CreditNotesListResponse extends HttpResponse
      */
     public function getFailedCreditNotes(): array
     {
-        return array_filter($this->data, fn($creditNote) => $creditNote['status'] === 0);
+        return array_filter($this->data, fn ($creditNote) => $creditNote['status'] === 0);
     }
 
     /**
@@ -139,7 +139,7 @@ class CreditNotesListResponse extends HttpResponse
      */
     public function getCreditNotesByCorrectionConcept(int $conceptCode): array
     {
-        return array_filter($this->data, function($creditNote) use ($conceptCode) {
+        return array_filter($this->data, function ($creditNote) use ($conceptCode) {
             return ($creditNote['correction_concept']['code'] ?? null) === $conceptCode;
         });
     }
@@ -149,7 +149,7 @@ class CreditNotesListResponse extends HttpResponse
      */
     public function getCreditNotesByOperationType(string $operationType): array
     {
-        return array_filter($this->data, function($creditNote) use ($operationType) {
+        return array_filter($this->data, function ($creditNote) use ($operationType) {
             return ($creditNote['operation_type']['code'] ?? null) === $operationType;
         });
     }
